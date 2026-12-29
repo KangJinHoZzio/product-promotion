@@ -1,0 +1,30 @@
+{
+  "name": "hello-clear-video",
+  "private": true,
+  "scripts": {
+    "dev": "remotion studio",
+    "typecheck": "tsc --noEmit",
+    "svg": "node scripts/make-svg.mjs",
+    "score": "node scripts/make-score.mjs",
+    "render": "remotion render HelloClear10 out/hello-clear-10s.mp4 --crf=16 --color-space=bt709",
+    "render:30": "remotion render HelloClear30 out/hello-clear-30s.mp4 --crf=14 --color-space=bt709",
+    "render:showcase": "remotion render HelloClearShowcase out/hello-clear-showcase.mp4 --crf=14 --color-space=bt709"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.551",
+    "@remotion/fonts": "4.0.551",
+    "@remotion/google-fonts": "4.0.551",
+    "@remotion/media": "4.0.551",
+    "@remotion/shapes": "4.0.551",
+    "culori": "4.0.2",
+    "date-fns": "4.4.0",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "remotion": "4.0.551"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "@types/react": "^19.0.0",
+    "typescript": "^5.8.0"
+  }
+}

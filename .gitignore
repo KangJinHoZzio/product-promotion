@@ -1,0 +1,13 @@
+# 비밀 키
+.env
+.env.*
+!.env.example
+
+# 설치 파일과 만들어진 결과물 (완성 영상은 구글 드라이브에 있음)
+node_modules/
+out/
+build/
+render-parts/
+*.mp4
+*.wav
+*.log
